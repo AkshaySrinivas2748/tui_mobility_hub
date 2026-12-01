@@ -72,7 +72,6 @@ flutter run
 
 ```bash
 flutter run \
-  --dart-define=USE_LIVE_API=true \
   --dart-define=API_BASE_URL=http://<your-host>:<port>
 ```
 
@@ -102,6 +101,5 @@ Build a release APK or AAB with `--dart-define` flags as needed:
 
 ```bash
 flutter build apk \
-  --dart-define=USE_LIVE_API=true \
   --dart-define=API_BASE_URL=https://<your-api-host>
 ```
